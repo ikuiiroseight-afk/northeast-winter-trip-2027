@@ -1,0 +1,18 @@
+{
+  "name": "雪线 · 2027 东北冬行计划",
+  "short_name": "雪线东北行",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f8fa",
+  "theme_color": "#d9eff8",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
